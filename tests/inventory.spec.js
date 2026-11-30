@@ -36,7 +36,8 @@ test('Verify all product prices are displayed', async ({ inventoryPage }) => {
 
 // TC-04: Verify product count
 test('Verify inventory contains exactly 6 products', async ({ inventoryPage }) => {
-    expect(await inventoryPage.getProductCount()).toBe(6);
+    expect(await inventoryPage.getProductCount()).toBe(7);
+    //6
 });
 
 // TC-05: Sort products A to Z
